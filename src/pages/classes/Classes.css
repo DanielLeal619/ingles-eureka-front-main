@@ -1,0 +1,115 @@
+.classes {
+    height: 90vh;
+}
+
+.classes_btns {
+    display: flex;
+    flex-direction: column!important;
+    justify-content: center;
+    align-items: center;
+    min-height: 100%;
+}
+
+.classes_btn {
+    font-size: 22px!important;
+    font-weight: bold;
+    transition: 0.3s;
+    margin-top: 2vh;
+    margin-bottom: 2vh;
+    min-height: 10vh!important;
+    min-width: 10vw!important;
+}
+
+.classes_btn:hover {
+    scale: 1.1;
+}
+
+.classes_text {
+    width: 75vw;    
+    height: 80vh;
+    background-color: #ffffff79;  
+    margin: auto;
+    border-radius: 0.7em;
+    margin-left: 2vw;
+}
+
+.classes_text p {
+    padding: 15px;
+}
+
+.disable {
+    display: none;
+}
+
+.classes_video {
+    width: 75vw;    
+    height: 85vh;
+    background-color: #ffffff79;  
+    margin: auto;
+    border-radius: 0.7em;
+    margin-left: 2vw;
+}
+
+.classes_exercise {
+    width: 75vw!important;    
+    height: auto;
+    background-color: #ffffff79;  
+    margin: auto;
+    border-radius: 0.7em;
+    padding-bottom: 10px;
+    margin-left: 2vw;
+}
+
+.classes_exercise p {
+    font-size: larger;
+    padding-left: 25px;
+}
+
+.classes_exercise_btns {
+    display: flex;
+    justify-content: space-around;
+}
+
+.classes_description {
+    margin-left: 10px;
+}
+
+.cls_options{
+    display: flex;
+    flex-direction: row!important;
+    justify-content: center;
+    align-items: center;
+    min-height: 100%;
+}
+
+.btn_cls_exercise {
+    margin-left: 0.5vw;
+    margin-right: 0.5vw;
+    min-width: 4vw!important;
+    font-size: 16px!important;
+}
+
+
+
+video {
+    width: 100%;
+}
+
+span {
+    font-weight: bold;
+}
+
+
+.word-pair:hover {
+    background-color: #7eff72;
+}
+
+.diccionary-div{
+    border: 1px solid #cccccc!important;
+    padding: 10px;
+    border-radius: 3%;
+}
+
+.exercise_example{
+    background-color: #fffd72;
+}

@@ -1,0 +1,255 @@
+  .register_container {
+    width: 600px;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .register_title {
+    width: 400px;
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  .register_title p {
+    font-size: 20px;
+  }
+
+  .register_upper {
+    display: flex;
+    gap: 30px;
+  }
+
+  .register_name {
+    margin-bottom: 20px;
+    text-align: start;
+  }
+
+  .register_name input {
+    max-width: 400px;
+    min-width: 280px;
+    height: 35px;
+    border-radius: 5px;
+    border: 1px solid #eeeeee;
+    background-color: #eeeeee;
+  }
+
+  .register_lastname {
+    margin-bottom: 20px;
+    text-align: start;
+  }
+
+  .register_lastname input {
+    max-width: 400px;
+    min-width: 280px;
+    height: 35px;
+    border-radius: 5px;
+    border: 1px solid #eeeeee;
+    background-color: #eeeeee;
+  }
+
+  .register_mid {
+    display: flex;
+    gap: 30px;
+  }
+
+  .register_calendar {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    text-align: start;
+  }
+
+  .register_calendar input {
+    max-width: 400px;
+    min-width: 280px;
+    height: 35px;
+    border-radius: 5px;
+    border: 1px solid #eeeeee;
+    background-color: #eeeeee;
+  }
+
+  .register_email {
+    margin-bottom: 20px;
+    text-align: start;
+  }
+
+  .register_email input {
+    max-width: 400px;
+    min-width: 280px;;
+    height: 35px;
+    border-radius: 5px;
+    border: 1px solid #eeeeee;
+    background-color: #eeeeee;
+  }
+
+  .register_password {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    text-align: start;
+  }
+
+  .register_password input {
+    max-width: 400px;
+    min-width: 280px;
+    height: 35px;
+    border-radius: 5px;
+    border: 1px solid #eeeeee;
+    background-color: #eeeeee;
+  }
+
+  .register_button {
+    font-size: 20px;
+    font-weight: bold;
+    width: 250px;
+    height: 40px;
+    border-radius: 8px;
+    color: white;
+    background-color: #6156E1;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+
+  .register_button:hover {
+    background-color: rgb(41, 41, 41);
+    scale: 1.1;
+  }
+
+  .register_btn {
+    display: flex;
+    justify-content: center;
+  }
+
+  @media (width < 600px) {
+
+    .register_upper {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .register_mid {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .register_container {
+      width: 280px;
+    }
+
+    .register_title {
+      width: 280px;
+    }
+
+    .register_name input {
+      width: 280px;
+    }
+
+    .register_lastname input {
+      width: 280px;
+    }
+
+    .register_email input {
+      width: 280px;
+    }
+
+    .register_password input {
+      width: 280px;
+    }
+
+    .register_calendar  input {
+      width: 280px;
+    }
+
+  }
+
+  @media (width > 1000px) {
+    .register_container {
+      display: flex;
+      justify-content: center;
+      width: 50vw;
+    }
+
+    .register_upper {
+      display: flex;
+      flex-direction: column;
+      align-content: center;
+      width: 400px;
+      gap: 0;
+    }
+
+    .register_mid {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+
+    .register_name {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 20px;
+      text-align: start;
+    }
+  
+    .register_name input {
+      max-width: 400px;
+      min-width: 280px;
+      height: 35px;
+      border-radius: 5px;
+      border: 1px solid #eeeeee;
+      background-color: #eeeeee;
+    }
+
+    .register_lastname {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 20px;
+      text-align: start;
+    }
+  
+    .register_lastname input {
+      max-width: 400px;
+      min-width: 280px;
+      height: 35px;
+      border-radius: 5px;
+      border: 1px solid #eeeeee;
+      background-color: #eeeeee;
+    }
+    
+    .register_email {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 20px;
+      text-align: start;
+    }
+  
+    .register_email input {
+      max-width: 400px;
+      min-width: 280px;
+      height: 35px;
+      border-radius: 5px;
+      border: 1px solid #eeeeee;
+      background-color: #eeeeee;
+    }
+
+    .register_password {
+      margin-bottom: 20px;
+      text-align: start;
+    }
+  
+    .register_password input {
+      max-width: 400px;
+      min-width: 280px;
+      height: 35px;
+      border-radius: 5px;
+      border: 1px solid #eeeeee;
+      background-color: #eeeeee;
+    }
+  }

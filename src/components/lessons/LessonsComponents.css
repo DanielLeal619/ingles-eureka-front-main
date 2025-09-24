@@ -1,0 +1,23 @@
+.lesson_container {
+    max-width: 280px;
+    background-image: linear-gradient(to left top, #1160d6, #008bea, #00a7be, #00b970, #8fc021);
+    border-radius: 0.7em;
+    box-shadow: 10px 5px 5px 2px rgba(0, 0, 0, 0.5);
+    margin: 0 20px 0 20px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.lesson_container:hover {
+    scale: 1.1;
+}
+
+.lesson_container h3 {
+    text-align: center;
+    padding-top: 0.7em;
+    padding-bottom: 0.7em;
+}
+
+.lesson_container p {
+    margin: 0 10px 20px 10px;
+}

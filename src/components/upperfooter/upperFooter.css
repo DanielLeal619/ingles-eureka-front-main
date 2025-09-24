@@ -1,0 +1,29 @@
+.upper-footer {
+    padding-top: 5%;
+    padding-bottom: 5%;
+}
+
+.upper-footer h2{
+color: white;
+}
+
+.upper-footer h2 {
+    font-size: 35px;
+}
+
+.upper-footer p {
+    color: white !important;  
+    font-size: 25px;  
+}
+
+.upper-footer button {
+    padding: 10px 20px;
+    transition: 0.3s;
+}
+
+.upper-footer button:hover {
+    scale: 1.1;
+    background-color: #49CB38 !important;    
+    border-color: #49CB38 !important;
+}
+

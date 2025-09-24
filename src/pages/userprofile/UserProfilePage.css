@@ -1,0 +1,15 @@
+.user_page {
+    display: flex;
+    justify-content: center;
+}
+ 
+.user_profile_container {
+    height: auto;
+    background-color: #EEEEEE;
+    width: 90%;
+    max-width: 600px;
+    border-radius: 1em;
+    margin-top: 20px;
+}
+
+@media (min-width: 768px) {}

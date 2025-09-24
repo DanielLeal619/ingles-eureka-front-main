@@ -1,0 +1,19 @@
+.lessons_page{
+    height: auto;  
+    margin-bottom: 2em;  
+}
+
+.lessons_title {
+    margin: auto;
+    padding-top: 1em;
+    padding-bottom: 1em;
+    color: #1d93fd !important;
+}
+
+.lessons_components{ 
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;    
+}
+

@@ -1,0 +1,53 @@
+.usermenu_container{
+    display: flex;
+    justify-content: end;
+    width: 100%;
+    position: absolute;
+    top: 60px;
+    right: 100px;
+    z-index: 1;
+}
+
+.usermenu_content {
+    background-color: #212529;
+    padding: 20px;
+    border: solid 3px white;
+    border-radius: 8px;
+    transform: translateY(-20px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.usermenu_content.show {
+    transform: translateY(0);
+}
+
+.usermenu_content.hidden {
+    display: none;
+    transform: translateY(-20px);
+}
+
+.usermenu_img {
+    display: flex;
+    justify-content: center;
+}
+
+.usermenu_container img{
+    width: 50px;
+    margin-bottom: 10px;
+}
+
+.usermenu_item {
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.usermenu_item:hover {
+    color: #86ED00;
+}
+
+@media (max-width: 991.98px) { 
+    
+}

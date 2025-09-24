@@ -1,0 +1,102 @@
+
+.navbar {
+    height: 60px;
+}
+
+.navbar_img img {
+    min-width: 160px;
+}
+
+.logo {
+    width: 10vw;
+}
+
+.navbar-toggler {
+    margin-right: 5%;
+}
+
+.navbar-brand {
+    margin-left: 5%;
+}
+
+.nav-link {
+    color: white
+}
+
+.nav-login {
+    position: absolute;
+    right: 300px;
+}
+
+.user_icon img{
+    width: 35px;
+    margin: 5px;
+    transition: 0.3s;
+    cursor: pointer;
+    margin-right: 100px;
+}
+
+.user_icon img:hover {
+    scale: 0.9;
+}
+
+.nav_usermenu {
+    display: none;
+}
+
+
+@media (max-width: 990px) {
+
+    
+    .navbar-collapse {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 56px;
+        left: 0;
+        padding-bottom: 15px;
+        width: 100%;
+        background-color: #32373b;
+        z-index: 1000;
+        transition: top 0.3s ease-in-out;
+    }
+
+    .navbar-toggler {
+        position: absolute;
+        right: 0;
+        top: 10px;
+    }
+
+    .navbar_list {
+        display: flex;
+        align-items: center;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        width: 100%;
+    }
+
+    .user_icon {
+        display: none;
+    }
+
+    .nav_usermenu {
+        display: block flex;
+        flex-direction: column;
+        margin-top: -20px;
+        font-weight: bold;
+    }
+
+    .nav_usermenu label {
+        margin-top: 15px;
+    }
+}
+
+
+
+@media (min-width: 992px) {
+
+    .navbar-collapse {
+        justify-content: flex-end;
+        padding-right: 5%;
+    }
+}

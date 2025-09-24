@@ -1,0 +1,66 @@
+.user_container {
+    padding: 20px;
+}
+
+.user_container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.user_img {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.user_img img {
+    width: 250px;
+    max-height: 250px;
+    margin-bottom: 10px;
+}
+
+.user_infodata input {
+    width: 100%;
+    padding-left: 7px;
+    border-radius: 0.5em;
+    background-color: #198f7938;
+}
+
+.user_data {
+    margin-bottom: 15px;
+    font-weight: 400;
+}
+
+.user_info {
+    display: flex;
+}
+
+.user_footer button {
+    font-size: 1em;
+    font-weight: bold;
+    width: 250px;
+    height: 40px;
+    border-radius: 8px;
+    color: white;
+    background-color: #6156E1;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.user_footer {
+    display: flex;
+    justify-content: center;
+}
+
+.user_footer_info {
+    display: flex;
+    height: 100px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.user_footer_info p {
+    font-weight: 500;
+}
+
